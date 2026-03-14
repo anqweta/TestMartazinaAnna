@@ -1,0 +1,10 @@
+package org.example;
+
+import java.util.Optional;
+
+public interface OrderRepository {
+    Optional<Order> findById(Integer id);
+    void save(Order order);
+
+    Optional<Order> findById(String id);
+}
